@@ -1,0 +1,42 @@
+{
+  "generated": "2026-06-01T14:55:00Z",
+  "synthetic": true,
+  "sensors": [
+    {
+      "id": "DEMO-01",
+      "name": "Demo Creek Crossing",
+      "lat": 0.12,
+      "lon": 0.21,
+      "depth_cm": null,
+      "status": "fault",
+      "trend_cm_per_10min": -0.29,
+      "battery_v": 4.0,
+      "updated": "2026-06-01T14:55:00Z",
+      "stale": false
+    },
+    {
+      "id": "DEMO-02",
+      "name": "Demo Mill Road Crossing",
+      "lat": 0.18,
+      "lon": 0.34,
+      "depth_cm": 3,
+      "status": "fault",
+      "trend_cm_per_10min": 0.4,
+      "battery_v": 3.1,
+      "updated": "2026-06-01T14:55:00Z",
+      "stale": false
+    },
+    {
+      "id": "DEMO-03",
+      "name": "Demo Ridge Crossing",
+      "lat": 0.33,
+      "lon": 0.15,
+      "depth_cm": 1,
+      "status": "unknown",
+      "trend_cm_per_10min": -0.74,
+      "battery_v": 4.0,
+      "updated": "2026-06-01T13:55:00Z",
+      "stale": true
+    }
+  ]
+}

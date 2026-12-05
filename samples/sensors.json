@@ -1,0 +1,46 @@
+[
+  {
+    "id": "DEMO-01",
+    "name": "Demo Creek Crossing",
+    "lat": 0.12,
+    "lon": 0.21,
+    "mount_height_cm": 250,
+    "road_level_cm": 60,
+    "warn_cm": 20,
+    "flood_cm": 45,
+    "stale_min": 30
+  },
+  {
+    "id": "DEMO-02",
+    "name": "Demo Mill Road Crossing",
+    "lat": 0.18,
+    "lon": 0.34,
+    "mount_height_cm": 150,
+    "road_level_cm": 40,
+    "warn_cm": 15,
+    "flood_cm": 35,
+    "stale_min": 30
+  },
+  {
+    "id": "DEMO-03",
+    "name": "Demo Ridge Crossing",
+    "lat": 0.33,
+    "lon": 0.15,
+    "mount_height_cm": 250,
+    "road_level_cm": 60,
+    "warn_cm": 20,
+    "flood_cm": 45,
+    "stale_min": 30
+  },
+  {
+    "id": "DEMO-04",
+    "name": "Demo Meadow Crossing",
+    "lat": 0.41,
+    "lon": 0.38,
+    "mount_height_cm": 240,
+    "road_level_cm": 60,
+    "warn_cm": 20,
+    "flood_cm": 45,
+    "stale_min": 30
+  }
+]

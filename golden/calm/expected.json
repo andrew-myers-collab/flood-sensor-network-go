@@ -1,0 +1,30 @@
+{
+  "generated": "2026-06-01T13:55:00Z",
+  "synthetic": true,
+  "sensors": [
+    {
+      "id": "DEMO-01",
+      "name": "Demo Creek Crossing",
+      "lat": 0.12,
+      "lon": 0.21,
+      "depth_cm": 2,
+      "status": "normal",
+      "trend_cm_per_10min": -0.4,
+      "battery_v": 3.9,
+      "updated": "2026-06-01T13:55:00Z",
+      "stale": false
+    },
+    {
+      "id": "DEMO-02",
+      "name": "Demo Ridge Crossing",
+      "lat": 0.33,
+      "lon": 0.15,
+      "depth_cm": 2,
+      "status": "normal",
+      "trend_cm_per_10min": -0.69,
+      "battery_v": 3.9,
+      "updated": "2026-06-01T13:55:00Z",
+      "stale": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+packets=282 accepted=275 rejected=7 sensors=4
+lost=3 reasons: PKT001=1 PKT002=1 PKT003=1 PKT004=1 PKT005=1 PKT007=1 PKT008=1

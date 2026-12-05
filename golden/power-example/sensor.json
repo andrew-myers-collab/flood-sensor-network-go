@@ -1,0 +1,13 @@
+{
+  "id": "DEMO-01",
+  "sensor_num": 1,
+  "mount_height_cm": 250,
+  "warn_cm": 20,
+  "flood_cm": 45,
+  "period_s": 300,
+  "battery_divider": 2.0,
+  "sleep_mA": 0.5,
+  "active_mA": 80,
+  "active_s": 4,
+  "capacity_mAh": 2000
+}
