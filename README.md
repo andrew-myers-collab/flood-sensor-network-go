@@ -4,6 +4,8 @@ Demonstration with synthetic data. Not an official warning. Never drive through 
 
 # flood-sensor-network-go
 
+[![ci](https://github.com/andrew-myers-collab/flood-sensor-network-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/flood-sensor-network-go/actions/workflows/ci.yml)
+
 A Go port of the Python project `flood-sensor-network`. Low-water crossings flood quickly and people drive into them. The original holds firmware for a low-cost ultrasonic water-level sensor, a Python core that turns raw packets into depth, trend, and status, and a static map page. This port gives the gateway side in Go: it decodes the packet log, applies the same packet rules (PKT001 to PKT008) and status rules, writes the same `data.json` map data, and prints the same power budget. Nobody has bench tested or field tested it. It makes no claim of accuracy or safety.
 
 ## Quick start
